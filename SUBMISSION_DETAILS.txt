@@ -1,0 +1,25 @@
+INTERNSHIP TASK SUBMISSION
+
+Task: JavaScript Logic & State Management
+Project: TaskFlow — Interactive To-Do List
+Domain: Web Development / JavaScript
+Technology: HTML5, CSS3, Vanilla JavaScript
+
+GitHub Repository:
+PASTE YOUR GITHUB REPOSITORY URL HERE
+
+Live Website:
+PASTE YOUR GITHUB PAGES URL HERE
+
+YouTube Demo:
+PASTE YOUR YOUTUBE VIDEO URL HERE
+
+Checklist:
+- Public GitHub repository
+- Upload individual source files
+- index.html in repository root
+- GitHub Pages enabled
+- Demonstrate Create, Edit, Complete, Delete
+- Demonstrate All / Active / Completed
+- Reload browser to demonstrate localStorage
+- README and project report included
